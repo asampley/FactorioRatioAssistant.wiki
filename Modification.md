@@ -1,6 +1,24 @@
 ## Introduction
 Recipes and machines can easily be added, removed, or modified by simply adding plain text files to the configuration directory (specified as the first argument when running the program). The types and locations of the files are shown here.
 
+## Init File
+Tired of always switching to assembling machine 3 when starting it up? Create an init file, which is just a series of commands, and run the program with the init file passed as the second argument.
+
+Format:
+```
+<Command 1>
+<Command 2>
+<Command 3>
+...
+```
+Example:
+```
+/level assembling machine 3
+/level furnace 3
+/machineoff furnace
+/raw electronic circuit
+```
+
 ## Items and Fluids Lists
 There is a file that contains the list of all valid items, and another that contains fluids. Items can be found in <code>\<config directory>/items</code>, and fluids can be found in <code>\<config directory>/fluids</code>. These files are used to ensure no typos or invalid items are used in recipes, to make mistakes easier to catch. This way, one does not end up writing "electronic circuts" in a file, and not notice until they are trying to find ratios for the item that uses them.
 
